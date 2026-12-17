@@ -11,24 +11,24 @@ A continuación, se presentan imágenes mediante microscopía óptica, donde se 
 import TissueCard from '@site/src/components/TissueCard';
 
 ## Túbulos renales (Riñón)
- <TissueCard title = '' category = 'Epitelio Simple Cubico' description = 'E&H' images = { [ { "caption": "Porta", "src": "/img/histologia/epitelial/de-revestimiento/simple/cubico/rinion/portarinion.jpg", }, { "caption": "x 4", "src": "/img/histologia/epitelial/de-revestimiento/simple/cubico/rinion/4xrinion.jpg", }, { "caption": "x 10", "src": "/img/histologia/epitelial/de-revestimiento/simple/cubico/rinion/10xrinion.jpg", }, { "caption": "x 40", "src": "/img/histologia/epitelial/de-revestimiento/simple/cubico/rinion/40xrinion.jpg", }, ] } />
+ <TissueCard title = '' category = 'Epitelio Simple Cubico' description = 'E&H' images = { [ { "caption": "Porta", "src": "/img/histologia/epitelial/de-revestimiento/simple/cubico/rinion/portarinion.jpg", }, { "caption": "x 4", "src": "/img/histologia/epitelial/de-revestimiento/simple/cubico/rinion/4xrinionref.jpg", }, { "caption": "x 10", "src": "/img/histologia/epitelial/de-revestimiento/simple/cubico/rinion/10xrinionref.jpg", }, { "caption": "x 40", "src": "/img/histologia/epitelial/de-revestimiento/simple/cubico/rinion/40xrinionref.jpg", }, ] } />
 
 falta  descripción
 
 ## Conductos biliares (Hígado)
 
- <TissueCard title = '' category = 'Epitelio Simple Cubico' description = 'E&H' images = { [ { "caption": "Porta", "src": "/img/histologia/epitelial/de-revestimiento/simple/cubico/higado/portahigado.jpg", }, { "caption": "x 4", "src": "/img/histologia/epitelial/de-revestimiento/simple/cubico/higado/4xhigado.jpg", }, { "caption": "x 10", "src": "/img/histologia/epitelial/de-revestimiento/simple/cubico/higado/10xhigado.jpg", }, { "caption": "x 40", "src": "/img/histologia/epitelial/de-revestimiento/simple/cubico/higado/40xhigado.jpg", }, ] } />
+ <TissueCard title = '' category = 'Epitelio Simple Cubico' description = 'E&H' images = { [ { "caption": "Porta", "src": "/img/histologia/epitelial/de-revestimiento/simple/cubico/higado/portahigado.jpg", }, { "caption": "x 4", "src": "/img/histologia/epitelial/de-revestimiento/simple/cubico/higado/4xhigadoref.jpg", }, { "caption": "x 10", "src": "/img/histologia/epitelial/de-revestimiento/simple/cubico/higado/10xhigadoref.jpg", }, { "caption": "x 40", "src": "/img/histologia/epitelial/de-revestimiento/simple/cubico/higado/40xhigadoref.jpg", }, ] } />
 
 falta  descripción
 
 ## Conductos pancreáticos (Páncreas)
 
-<TissueCard title = '' category = 'Epitelio Simple Cubico' description = 'E&H' images = { [ { "caption": "Porta", "src": "/img/histologia/epitelial/de-revestimiento/simple/cubico/pancreas/portapancreas.jpg", }, { "caption": "x 4", "src": "/img/histologia/epitelial/de-revestimiento/simple/cubico/pancreas/4xpancreas.jpg", }, { "caption": "x 10", "src": "/img/histologia/epitelial/de-revestimiento/simple/cubico/pancreas/10xpancreas.jpg", }, { "caption": "x 40", "src": "/img/histologia/epitelial/de-revestimiento/simple/cubico/pancreas/40xpancreas.jpg", }, ] } />
+<TissueCard title = '' category = 'Epitelio Simple Cubico' description = 'E&H' images = { [ { "caption": "Porta", "src": "/img/histologia/epitelial/de-revestimiento/simple/cubico/pancreas/portapancreas.jpg", }, { "caption": "x 4", "src": "/img/histologia/epitelial/de-revestimiento/simple/cubico/pancreas/4xpancreasref.jpg", }, { "caption": "x 10", "src": "/img/histologia/epitelial/de-revestimiento/simple/cubico/pancreas/10xpancreasref.jpg", }, { "caption": "x 40", "src": "/img/histologia/epitelial/de-revestimiento/simple/cubico/pancreas/40xpancreasref.jpg", }, ] } />
 
 falta descripción
 
 ## Ovarios (epitelio germinativo)
 
-<TissueCard title = '' category = 'Epitelio Simple Cubico' description = 'E&H' images = { [ { "caption": "Porta", "src": "/img/histologia/epitelial/de-revestimiento/simple/cubico/ovario/portaovario3a.jpg", }, { "caption": "x 4", "src": "/img/histologia/epitelial/de-revestimiento/simple/cubico/ovario/4xovario3a.jpg", }, { "caption": "x 10", "src": "/img/histologia/epitelial/de-revestimiento/simple/cubico/ovario/10xovario3a.jpg", }, { "caption": "x 40", "src": "/img/histologia/epitelial/de-revestimiento/simple/cubico/ovario/40xovario3a.jpg", }, ] } />
+<TissueCard title = '' category = 'Epitelio Simple Cubico' description = 'E&H' images = { [ { "caption": "Porta", "src": "/img/histologia/epitelial/de-revestimiento/simple/cubico/ovario/portaovario3aref.jpg", }, { "caption": "x 4", "src": "/img/histologia/epitelial/de-revestimiento/simple/cubico/ovario/4xovario3a.jpg", }, { "caption": "x 10", "src": "/img/histologia/epitelial/de-revestimiento/simple/cubico/ovario/10xovario3aref.jpg", }, { "caption": "x 40", "src": "/img/histologia/epitelial/de-revestimiento/simple/cubico/ovario/40xovario3aref.jpg", }, ] } />
 
 falta descripción
