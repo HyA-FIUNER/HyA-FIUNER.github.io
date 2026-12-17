@@ -18,10 +18,19 @@ Su función primordial es:
  
 *Histológicamente, este epitelio es menos común que otros tipos estratificados, pero juega un papel clave en el recubrimiento de ciertos conductos glandulares*.
 
-## Glándulas salivales
-
+import TissueCard from '@site/src/components/TissueCard';
 
 ## Glándulas mamarias
+
+ <TissueCard title = '' category = 'Epitelio Cubico Estratificado' description = 'E&H' images = { [ { "caption": "Porta", "src": "/img/histologia/epitelial/de-revestimiento/epitelio_estratificado/cubico/portamama.jpg", }, { "caption": "x 4", "src": "/img/histologia/epitelial/de-revestimiento/epitelio_estratificado/cubico/4xmamaref.jpg", }, { "caption": "x 10", "src": "/img/histologia/epitelial/de-revestimiento/epitelio_estratificado/cubico/10xmamaref.jpg", }, { "caption": "x 40", "src": "/img/histologia/epitelial/de-revestimiento/epitelio_estratificado/cubico/40xmamaref.jpg", }, ] } />
+
+falta  descripción
+
+## Glándulas salivales
+
+ <TissueCard title = '' category = 'Epitelio Cubico Estratificado' description = 'E&H' images = { [ { "caption": "Porta", "src": "/img/histologia/epitelial/de-revestimiento/epitelio_estratificado/cubico/portasubmaxilar.jpg", }, { "caption": "x 4", "src": "/img/histologia/epitelial/de-revestimiento/epitelio_estratificado/cubico/4xsubmaxilarref.jpg", }, { "caption": "x 10", "src": "/img/histologia/epitelial/de-revestimiento/epitelio_estratificado/cubico/10xsubmaxilarref.jpg", }, { "caption": "x 40", "src": "/img/histologia/epitelial/de-revestimiento/epitelio_estratificado/cubico/40xsubmaxilarref.jpg", }, ] } />
+
+falta  descripción
 
 
 
