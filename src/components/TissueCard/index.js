@@ -1,14 +1,10 @@
 import React, { useState, useEffect } from 'react';
 import BrowserOnly from '@docusaurus/BrowserOnly';
-import { useBaseUrlUtils } from '@docusaurus/useBaseUrl';
 import ModalGallery from '../ModalGallery';
 import styles from './styles.module.css';
 
-const TissueCardIntern = ({ title, category, description, images: rawImages }) => {
-    if (!rawImages || rawImages.length === 0) return null;
-
-    const { withBaseUrl } = useBaseUrlUtils();
-    const images = rawImages.map(img => ({ ...img, src: withBaseUrl(img.src) }));
+const TissueCardIntern = ({ title, category, description, images }) => {
+    if (!images || images.length === 0) return null;
 
     // Calcula el índice inicial basado en la cantidad de imágenes
     const initialSlideIndex = images.length === 3 ? 0 : (images.length === 4 ? 1 : 0);
